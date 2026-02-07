@@ -1,0 +1,340 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: cyan;
+    color: white;
+}
+
+
+::selection{
+    background-color: green;
+    color: white;
+}
+/*-----------Cabecera */
+header {
+    background-color: red;
+    color: black;
+    display: flex;
+    height: 20vh;
+    width: 100%;
+    justify-content: space-evenly;
+    align-items:center;
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+
+}
+.contenedor{
+    width: 100%;
+}
+h1 {
+    color: white;
+}
+
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+
+}
+
+.enunciado::first-letter{
+    color: red;
+    font-size:  2rem;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+   background-color: black;
+   color: white;
+   box-shadow: 5px 5px 5px ;
+}
+
+.registrar a {
+    color: blue;
+    background-color: white;
+    text-decoration: none;
+    padding: 3px;
+    border-radius: 5px;
+}
+
+.imagenchica {
+    align-items: center;
+    width: 100px;
+    color: black;
+
+
+}
+
+.imagenchica2 {
+    align-items: center;
+    width: 200px;
+    color: black;
+
+
+}
+
+.registrar :active{
+    background-color: red;
+    color: white;
+}
+
+
+.activo {
+    background-color: black;
+    color: white;
+
+
+}
+
+
+.imagenchica {
+    width: 400px;
+}
+
+/*-----------Cabecera */
+
+
+/*-----------Main */
+
+.titulo {
+    background-color: white;
+    color: black;
+    height: 80%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.ver {
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.destacados,
+.servicio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.destacados h2,
+.servicio {
+    margin-top: 20px;
+    color: red;
+}
+
+.contenedorcard,
+.contenedortarjeta {
+    display: flex;
+    gap: 60px;
+    margin: 40px 0px;
+
+}
+
+.card,
+.tarjeta {
+    width: 400px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    color: black;
+    text-align: center;
+}
+
+
+.relativecard {
+    position: relative;
+}
+
+.absolutecard {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: red;
+    color: white;
+    padding: 2px;
+
+}
+
+/*-----------Main */
+/*-----------Pie de pagina */
+footer {
+
+    background-color: red;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 30vh;
+}
+
+.contenedorfooter {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 40px;
+
+}
+
+.listafooter {
+    list-style: none;
+}
+
+.listafooter a {
+    color: white;
+    text-decoration: none;
+}
+
+.listafooter li {
+    margin: 4px 0px;
+}
+
+.copyright {
+    border-top: 1px solid white;
+    text-align: center;
+    padding: 15px;
+}
+
+/*-----------Pie de pagina */
+
+/*----------- html Perros */
+.mainperros {
+    color: black;
+    display: grid;
+    grid-template-columns: 30vw 70vw;
+    gap: 20px;
+}
+
+.filtroaside {
+    background-color: rgb(245, 223, 183);
+    text-align: center;
+}
+
+.galerias_productos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.productos_index a:hover {
+    background-color: red;
+    color: black;
+}
+
+.productos_index a {
+    margin-bottom: 20%;
+    color: white;
+    background-color: red;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 20px;
+    text-align: center;
+
+
+}
+
+
+
+
+.productos_index img {
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+
+
+/*----------- html Perros */
+
+
+
+
+
+
+/*-----------mediaquery */
+
+@media(max-width:520px) {
+    header {
+        flex-direction: column;
+        top: 0px;
+        z-index: 1;
+    }
+
+    nav ul {
+        margin: 1px;
+
+    }
+
+
+    .registrar {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+
+    .titulo {
+
+        flex-direction: column;
+
+
+    }
+
+    .destacados,
+    .servicio {
+
+        flex-direction: column;
+
+    }
+
+
+
+    .contenedorcard,
+    .contenedortarjeta {
+        flex-direction: column;
+
+    }
+
+
+    .card,
+    .tarjeta {
+
+        flex-direction: column;
+
+
+    }
+
+
+    .mainperros {
+
+        grid-template-columns: 100vw;
+        gap: 40px;
+    }
+
+    .galerias_productos {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-bottom: 60px;
+
+    }
+}
