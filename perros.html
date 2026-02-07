@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perros</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<div class="contenedor"></div>
+
+<body>
+
+    <header>
+        <h1>Petshop Lima</h1>
+
+        <nav>
+            <ul>
+                <li><a href="/Users/davidgarcia/Desktop/PRE ENTREGA 2 GARCIA CAMACHO/index.html">Inicio</a></li>
+                <li><a href="#" class="activo">Perros</a></li>
+                <li><a href="pages/gatos.html">Gatos</a></li>
+                <li><a href="pages/otrasmascotas.html">Otras mascotas</a></li>
+                <li><a href="pages/contactanos.html">Contactanos</a></li>
+                <li><a href="pages/nosotros.html">Nosotros</a></li>
+
+
+            </ul>
+        </nav>
+        <div class="registrar">
+            <a href="">Registrate</a>
+        </div>
+    </header>
+    <main class="mainperros">
+        <aside class="filtroaside">
+            <h2>En esta secccion encontraras productos para tu mascota</h2>
+
+            <form class="filtroform">
+
+                <label for="categoria">Categoria</label>
+                <select name="categoria" id="categoriaid">
+                    <option value="comida">Comida</option>
+                    <option value="ropa">Ropa</option>
+                    <option value="juguetes">Juguetes</option>
+                    <option value="arnes">Arneses</option>
+                </select>
+
+
+
+                <fieldset>
+                    <legend>Tipo de producto:</legend>
+                    <label for="tipo1">
+                        <input type="checkbox" name="tipo" id="tipo1" value="nuevo">Nuevo
+                    </label>
+                    <label for="tipo2">
+                        <input type="checkbox" name="tipo" id="tipo2" value="popular"> Poppular
+                    </label>
+                    <label for="tipo3">
+                        <input type="checkbox" name="tipo" id="tipo3" value="oferta">Oferta
+                    </label>
+                </fieldset>
+
+                <fieldset class="rangoprecio">
+                    <legend>Rango de precio:</legend>
+                    <label for="preciomin">Precio minimo:S/. <span id="precio_min_van"></span>
+                        <input type="range" name="precio_min" id="preciomin" min="0" value="minimo">
+                    </label>
+                    <label for="preciomax">Precio Maximo:S/. <span id="precio_max_van"></span>
+                        <input type="range" name="precio_max" id="preciomax" min="0" value="maximo">
+                    </label>
+                </fieldset>
+
+
+                <fieldset>
+                    <legend>Disponibilidad:</legend>
+                    <label for="disponiblesi">
+                        <input type="radio" id="disponible_si" name="disponible" value="disponiblesi">Si
+                    </label>
+                    <label for="disponibleno">
+                        <input type="radio" id="disponible_no" name="disponibleno" value="disponibleno">No
+                    </label>
+                </fieldset>
+                <input type="submit" value="Guardar">
+            </form>
+        </aside>
+
+        <section class="sectionproductos">
+            <h2>Productos</h2>
+
+            <div class="galerias_productos">
+
+                <div class="productos_index">
+                    <figure>
+                        <img src="img/bulldog.jpg"
+                            alt="Promocion 1" class="imagenchica">
+                    </figure>
+                  
+                    <div class="caja1">
+                        <div>
+                            <h3>Promocion 1: Arneses desde S/.100</h3>
+                            <p></p>
+
+                        </div>
+                        <a href="#">Añadir al carrito</a>
+                    </div>
+                </div>
+
+                <div class="productos_index">
+                    <img src="/img/bulldogchico.webp"
+                        alt="Promocion 2" class="imagenchica">
+                    <div class="caja2">
+                        <div>
+                            <h3>Promocion 2</h3>
+                            <p>Arneses desde S/.100</p>
+                        </div>
+                        <a href="#">Añadir al carrito</a>
+                    </div>
+                </div>
+
+                <div class="productos_index">
+                    <img src="/img/bulldogmarron.jpg"
+                        alt="Promocion 3" class="imagenchica">
+                    <div class="caja3">
+                        <div>
+                            <h3>Promocion 3</h3>
+                            <p>Arneses desde S/.100</p>
+                        </div>
+                        <a href="#">Añadir al carrito</a>
+
+                    </div>
+                </div>
+
+                <div class="productos_index">
+                    <img src="/img/perritocasaca.webp"
+                        alt="Promocion 4" class="imagenchica">
+                    <div class="caja4">
+                        <div>
+                            <h3>Promocion 4</h3>
+                            <p>Arneses desde S/.100</p>
+
+                        </div>
+                        <a href="#">Añadir al carrito</a>
+
+                    </div>
+
+                </div>
+
+                <div class="productos_index">
+                    <img src="/img/bulldog.jpg" alt="Promocion 5"
+                        class="imagenchica">
+                    <div class="caja5">
+                        <div>
+                            <h3>Promocion 5</h3>
+                            <p>Arneses desde S/.100</p>
+                        </div>
+
+                        <a href="#">Añadir al carrito</a>
+
+                    </div>
+                </div>
+
+                <div class="productos_index">
+                    <img src="/img/bulldog.jpg" alt="Promocion 6"
+                        class="imagenchica">
+                    <div class="caja6">
+                        <div>
+                            <h3>Promocion 6</h3>
+                            <p>Arneses desde S/.100</p>
+                        </div>
+                        <a href="#">Añadir al carrito</a>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+    <footer>
+        <div class="contenedorfooter">
+            <ul class="listafooter">
+                <li><a href="">Inicio</a></li>
+                <li><a href="">Productos</a></li>
+                <li><a href="">Contactanos</a></li>
+            </ul>
+
+            <ul class="listafooter">
+                <li><a href="">Perros</a></li>
+                <li><a href="">Gatos</a></li>
+                <li><a href="">Otras mascotas</a></li>
+            </ul>
+
+            <ul class="listafooter">
+                <li><a href="">Instagram</a></li>
+                <li><a href="">Facebook</a></li>
+                <li><a href="">WhatsApp</a></li>
+            </ul>
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 Petshop Lima - Petshoplima@gmail.com </p>
+
+        </div>
+    </footer>
+
+</body>
+
+
+
+
+</html>
